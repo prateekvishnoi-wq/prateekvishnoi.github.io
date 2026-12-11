@@ -79,6 +79,8 @@ h3 { font-size: 1.05rem; line-height: 1.4; }
 .course-code { font-weight: 660; color: var(--accent); font-size: .9rem; font-variant-numeric: tabular-nums; }
 .course-name { font-weight: 590; color: var(--ink); }
 
+.random-intro { max-width: 46rem; color: var(--muted); font-size: 1.05rem; }
+.random-section { margin-top: clamp(1.5rem, 4vw, 2.5rem); padding-top: clamp(1.5rem, 4vw, 2.5rem); }
 .video-feature { min-width: 0; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: .25rem; overflow: hidden; background: var(--ink); }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
