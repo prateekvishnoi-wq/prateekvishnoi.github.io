@@ -1,0 +1,1179 @@
+1
+00:00:01,690 --> 00:00:04,170
+You walk into a supermarket.
+
+2
+00:00:04,220 --> 00:00:05,990
+Eight checkout lines.
+
+3
+00:00:06,040 --> 00:00:07,550
+Which one do you join?
+
+4
+00:00:08,400 --> 00:00:12,700
+You could walk the whole row, and count every single person.
+
+5
+00:00:12,750 --> 00:00:15,600
+You could close your eyes, and just pick one.
+
+6
+00:00:16,330 --> 00:00:18,800
+Or you do what most of us do.
+
+7
+00:00:18,850 --> 00:00:22,560
+You glance at two lines, and join the shorter one.
+
+8
+00:00:23,520 --> 00:00:25,060
+It feels lazy.
+
+9
+00:00:25,110 --> 00:00:31,860
+But hidden inside that lazy little habit is one of the most surprising ideas in computer science.
+
+10
+00:00:32,720 --> 00:00:36,610
+To see it, we need a robot, some tubes, and a lot of balls.
+
+11
+00:00:41,070 --> 00:00:42,440
+This is Pip.
+
+12
+00:00:42,490 --> 00:00:47,570
+Pip works the night shift in a warehouse, and has exactly one job.
+
+13
+00:00:47,620 --> 00:00:49,960
+Put every ball into a tube.
+
+14
+00:00:50,010 --> 00:00:51,060
+Any tube.
+
+15
+00:00:53,240 --> 00:00:55,880
+There is no map, and no manager.
+
+16
+00:00:55,930 --> 00:00:58,090
+So Pip picks at random.
+
+17
+00:00:58,140 --> 00:00:59,830
+Sounds fair, right?
+
+18
+00:00:59,880 --> 00:01:02,210
+Every tube has the same chance.
+
+19
+00:01:03,200 --> 00:01:04,930
+One tube in ten.
+
+20
+00:01:04,980 --> 00:01:07,100
+Every throw, the same odds.
+
+21
+00:01:07,950 --> 00:01:09,780
+But luck is lumpy.
+
+22
+00:01:09,830 --> 00:01:14,070
+Some tubes stay nearly empty, while one just keeps climbing.
+
+23
+00:01:14,120 --> 00:01:15,080
+And climbing.
+
+24
+00:01:17,780 --> 00:01:18,470
+Ouch.
+
+25
+00:01:18,520 --> 00:01:20,020
+Nobody cheated.
+
+26
+00:01:20,070 --> 00:01:22,710
+Every throw was perfectly fair.
+
+27
+00:01:22,760 --> 00:01:24,280
+So what went wrong?
+
+28
+00:01:27,479 --> 00:01:29,050
+Think about rain.
+
+29
+00:01:29,100 --> 00:01:32,490
+Here is a courtyard with one hundred stones.
+
+30
+00:01:32,539 --> 00:01:35,670
+And here come exactly one hundred raindrops.
+
+31
+00:01:36,369 --> 00:01:39,710
+You might expect one drop on every stone.
+
+32
+00:01:39,759 --> 00:01:41,729
+That almost never happens.
+
+33
+00:01:42,550 --> 00:01:44,920
+Some stones get hit twice.
+
+34
+00:01:44,970 --> 00:01:46,750
+Some, three times.
+
+35
+00:01:46,800 --> 00:01:49,479
+One poor stone was hit four times.
+
+36
+00:01:50,300 --> 00:01:52,380
+And look at the dry ones.
+
+37
+00:01:52,429 --> 00:01:55,539
+Thirty seven stones, untouched.
+
+38
+00:01:55,589 --> 00:02:01,000
+Run it again and again, and on average you will always get about thirty seven.
+
+39
+00:02:01,860 --> 00:02:03,460
+Why thirty seven?
+
+40
+00:02:03,510 --> 00:02:06,280
+Pick just one stone, and watch it.
+
+41
+00:02:06,330 --> 00:02:10,850
+A single drop will miss it ninety nine times out of a hundred.
+
+42
+00:02:10,900 --> 00:02:13,660
+So it is very likely to stay dry.
+
+43
+00:02:14,510 --> 00:02:16,879
+But then comes another drop.
+
+44
+00:02:16,929 --> 00:02:18,179
+And another.
+
+45
+00:02:18,230 --> 00:02:21,469
+Each one takes away a little of that luck.
+
+46
+00:02:21,519 --> 00:02:23,179
+After all one hundred drops,
+
+47
+00:02:23,230 --> 00:02:28,540
+the chance that our stone is still dry has fallen to about thirty seven percent.
+
+48
+00:02:29,500 --> 00:02:32,209
+And that is true for every stone.
+
+49
+00:02:32,260 --> 00:02:35,980
+So about thirty seven of the hundred are never touched.
+
+50
+00:02:37,079 --> 00:02:39,089
+That is not bad luck.
+
+51
+00:02:39,140 --> 00:02:42,390
+That is simply what randomness looks like.
+
+52
+00:02:42,440 --> 00:02:44,700
+We expect it to be smooth.
+
+53
+00:02:44,750 --> 00:02:45,890
+It isn't.
+
+54
+00:02:45,940 --> 00:02:47,320
+It comes in clumps.
+
+55
+00:02:50,620 --> 00:02:53,160
+You have met these clumps before.
+
+56
+00:02:53,210 --> 00:02:55,940
+Put twenty three people in a room.
+
+57
+00:02:55,990 --> 00:02:59,310
+What are the chances that two of them share a birthday?
+
+58
+00:03:00,310 --> 00:03:04,750
+Three hundred and sixty five days, only twenty three people.
+
+59
+00:03:04,800 --> 00:03:06,230
+It feels tiny.
+
+60
+00:03:06,280 --> 00:03:09,290
+But it is slightly better than a coin flip.
+
+61
+00:03:10,150 --> 00:03:13,760
+Because it is not about you and one other person.
+
+62
+00:03:13,810 --> 00:03:15,740
+Among twenty three people,
+
+63
+00:03:15,790 --> 00:03:18,880
+there are two hundred and fifty three different pairs.
+
+64
+00:03:18,930 --> 00:03:21,450
+That is a lot of chances to collide.
+
+65
+00:03:22,280 --> 00:03:27,160
+Random things pile up, far sooner than our intuition says.
+
+66
+00:03:30,440 --> 00:03:33,549
+So how tall does the tallest tower get?
+
+67
+00:03:33,600 --> 00:03:36,249
+Give a thousand tubes a thousand balls,
+
+68
+00:03:36,299 --> 00:03:39,559
+and the tallest will usually hold five or six.
+
+69
+00:03:40,260 --> 00:03:43,450
+Remember, that is one ball for each tube.
+
+70
+00:03:43,500 --> 00:03:47,500
+A perfect world would give every tube exactly one.
+
+71
+00:03:48,359 --> 00:03:51,089
+A million tubes, a million balls?
+
+72
+00:03:51,140 --> 00:03:52,429
+Around nine.
+
+73
+00:03:52,480 --> 00:03:53,589
+A billion?
+
+74
+00:03:53,640 --> 00:03:55,029
+About twelve.
+
+75
+00:03:55,079 --> 00:03:57,369
+The average is always one.
+
+76
+00:03:57,420 --> 00:04:00,250
+But the worst case keeps creeping up.
+
+77
+00:04:01,109 --> 00:04:05,010
+And in real life, the worst case is the one that hurts.
+
+78
+00:04:05,060 --> 00:04:07,089
+It is the longest queue.
+
+79
+00:04:07,140 --> 00:04:08,989
+The slowest website.
+
+80
+00:04:09,040 --> 00:04:11,350
+The patient who waits all night.
+
+81
+00:04:14,680 --> 00:04:16,820
+There is an obvious fix.
+
+82
+00:04:16,870 --> 00:04:21,760
+Check every tube, every single time, and choose the emptiest one.
+
+83
+00:04:22,710 --> 00:04:24,820
+And it works, perfectly.
+
+84
+00:04:24,870 --> 00:04:26,690
+But look at poor Pip.
+
+85
+00:04:26,740 --> 00:04:30,040
+A thousand tubes means a thousand looks.
+
+86
+00:04:30,090 --> 00:04:31,310
+For one ball.
+
+87
+00:04:32,280 --> 00:04:35,919
+Meanwhile, the next balls are already piling up.
+
+88
+00:04:36,890 --> 00:04:39,650
+Blind luck is fast, but messy.
+
+89
+00:04:39,700 --> 00:04:43,280
+Perfect knowledge is tidy, but slow.
+
+90
+00:04:43,330 --> 00:04:45,799
+So here is the real question.
+
+91
+00:04:45,849 --> 00:04:49,870
+What is the least amount of looking that still does the job?
+
+92
+00:04:53,590 --> 00:04:54,580
+But wait.
+
+93
+00:04:54,630 --> 00:04:56,020
+Why look at all?
+
+94
+00:04:56,070 --> 00:04:58,440
+Pip could simply take turns.
+
+95
+00:04:58,490 --> 00:05:00,830
+Ball one goes in tube one.
+
+96
+00:05:00,880 --> 00:05:03,080
+Ball two goes in tube two.
+
+97
+00:05:03,130 --> 00:05:06,840
+And so on, up to the last tube, and then back to the start.
+
+98
+00:05:07,850 --> 00:05:12,310
+And for one Pip, with balls that never leave, this is perfect.
+
+99
+00:05:12,360 --> 00:05:15,190
+Every tube gets exactly the same.
+
+100
+00:05:15,240 --> 00:05:16,960
+So, what is the problem?
+
+101
+00:05:18,080 --> 00:05:19,390
+Problem one.
+
+102
+00:05:19,440 --> 00:05:22,830
+Real systems do not have just one Pip.
+
+103
+00:05:22,880 --> 00:05:27,150
+They have many, and each one keeps its own private count.
+
+104
+00:05:27,989 --> 00:05:31,059
+Here are ten Pips, with three balls each.
+
+105
+00:05:31,109 --> 00:05:33,359
+They all begin at tube one.
+
+106
+00:05:33,409 --> 00:05:35,760
+Then they all move to tube two.
+
+107
+00:05:35,810 --> 00:05:37,450
+And then, tube three.
+
+108
+00:05:38,600 --> 00:05:40,830
+Three tubes are piled high.
+
+109
+00:05:40,880 --> 00:05:42,570
+Seven are empty.
+
+110
+00:05:42,620 --> 00:05:45,820
+Everybody took turns, and it still went wrong.
+
+111
+00:05:47,170 --> 00:05:48,419
+Problem two.
+
+112
+00:05:48,469 --> 00:05:51,260
+In real life, a ball is a job.
+
+113
+00:05:51,310 --> 00:05:55,799
+Most jobs finish quickly, and the ball disappears.
+
+114
+00:05:55,849 --> 00:05:57,719
+But some jobs are huge.
+
+115
+00:05:58,540 --> 00:06:00,220
+Look at tube three.
+
+116
+00:06:00,270 --> 00:06:04,980
+It is stuck on one huge job, and nothing behind it can move.
+
+117
+00:06:05,030 --> 00:06:09,260
+But every time its turn comes, it still gets one more ball.
+
+118
+00:06:10,280 --> 00:06:12,869
+Because taking turns never looks.
+
+119
+00:06:12,919 --> 00:06:16,599
+It shares the balls evenly, but not the work.
+
+120
+00:06:18,000 --> 00:06:20,179
+So Pip does have to look.
+
+121
+00:06:20,229 --> 00:06:22,289
+But maybe, only a little.
+
+122
+00:06:25,517 --> 00:06:27,796
+And then, Pip has an idea.
+
+123
+00:06:27,847 --> 00:06:29,566
+One tiny change.
+
+124
+00:06:29,616 --> 00:06:31,816
+Pick two tubes at random.
+
+125
+00:06:31,866 --> 00:06:33,207
+Look at both.
+
+126
+00:06:33,257 --> 00:06:35,327
+And choose the shorter one.
+
+127
+00:06:36,867 --> 00:06:37,847
+That's it.
+
+128
+00:06:37,897 --> 00:06:39,777
+Not a hundred looks.
+
+129
+00:06:39,827 --> 00:06:40,907
+Not ten.
+
+130
+00:06:40,957 --> 00:06:42,947
+Just one extra look.
+
+131
+00:06:44,757 --> 00:06:48,066
+Pip does not know where the emptiest tube is.
+
+132
+00:06:48,116 --> 00:06:51,347
+Pip only knows which of these two is better.
+
+133
+00:06:51,397 --> 00:06:53,616
+And that turns out to be enough.
+
+134
+00:06:54,837 --> 00:06:57,486
+Empty the tubes, and start again.
+
+135
+00:06:57,537 --> 00:06:59,647
+The same number of balls.
+
+136
+00:06:59,697 --> 00:07:01,327
+The same ten tubes.
+
+137
+00:07:02,427 --> 00:07:04,097
+No giant tower.
+
+138
+00:07:04,147 --> 00:07:05,447
+Almost level.
+
+139
+00:07:09,926 --> 00:07:12,387
+But ten tubes could be a fluke.
+
+140
+00:07:12,437 --> 00:07:14,037
+So let's go big.
+
+141
+00:07:14,087 --> 00:07:16,787
+Nine hundred tubes on each side.
+
+142
+00:07:16,837 --> 00:07:19,287
+Nine thousand balls for each.
+
+143
+00:07:19,337 --> 00:07:21,957
+The average will be exactly ten.
+
+144
+00:07:22,547 --> 00:07:25,017
+Here is how to read this picture.
+
+145
+00:07:25,067 --> 00:07:27,497
+Every column is one tube.
+
+146
+00:07:27,547 --> 00:07:29,607
+Blue green means low.
+
+147
+00:07:29,657 --> 00:07:32,037
+Yellow means about average.
+
+148
+00:07:32,087 --> 00:07:34,697
+And red means dangerously tall.
+
+149
+00:07:35,697 --> 00:07:38,386
+On the left, one random choice.
+
+150
+00:07:38,436 --> 00:07:39,897
+On the right, two.
+
+151
+00:07:39,947 --> 00:07:42,607
+Before it finishes, make a guess.
+
+152
+00:07:42,657 --> 00:07:45,686
+How much can one extra look really change?
+
+153
+00:07:48,697 --> 00:07:51,567
+The left has become a mountain range.
+
+154
+00:07:51,617 --> 00:07:54,867
+The tallest tower holds twenty four balls.
+
+155
+00:07:54,917 --> 00:07:56,757
+The shortest holds one.
+
+156
+00:07:57,587 --> 00:07:58,787
+And the right?
+
+157
+00:07:58,837 --> 00:08:02,647
+Every single tube sits between seven and twelve.
+
+158
+00:08:02,697 --> 00:08:04,497
+Almost perfectly flat.
+
+159
+00:08:08,887 --> 00:08:12,027
+Why does something so small do so much?
+
+160
+00:08:12,077 --> 00:08:13,717
+Let's slow it down.
+
+161
+00:08:13,767 --> 00:08:18,157
+A ball arrives, and sees one tall tube, and one short tube.
+
+162
+00:08:18,736 --> 00:08:20,507
+It takes the short one.
+
+163
+00:08:20,557 --> 00:08:22,937
+The tall tower is left alone.
+
+164
+00:08:24,067 --> 00:08:28,676
+For a tall tower to grow, the ball has to be unlucky twice.
+
+165
+00:08:28,727 --> 00:08:31,667
+Both of its picks must already be tall.
+
+166
+00:08:33,636 --> 00:08:39,766
+With one pick, a single unlucky throw is enough to make a tall tower taller.
+
+167
+00:08:39,816 --> 00:08:42,886
+With two picks, one bad pick is not a problem,
+
+168
+00:08:42,936 --> 00:08:45,176
+because the other one can save you.
+
+169
+00:08:49,247 --> 00:08:51,367
+Now put numbers on it.
+
+170
+00:08:51,417 --> 00:08:53,757
+Here are ten thousand tubes.
+
+171
+00:08:53,807 --> 00:08:55,977
+Say one in ten is tall.
+
+172
+00:08:57,097 --> 00:09:00,217
+What are the chances of picking two tall ones?
+
+173
+00:09:00,266 --> 00:09:02,546
+Take it one step at a time.
+
+174
+00:09:03,267 --> 00:09:06,417
+The first pick is tall one time in ten.
+
+175
+00:09:06,467 --> 00:09:11,537
+And even when that happens, the second pick is tall only one time in ten.
+
+176
+00:09:12,347 --> 00:09:16,187
+So both together is one tenth, of one tenth.
+
+177
+00:09:16,237 --> 00:09:18,067
+About one in a hundred.
+
+178
+00:09:19,416 --> 00:09:24,057
+So only about one tube in a hundred reaches the next level.
+
+179
+00:09:24,107 --> 00:09:28,707
+To climb once more, a ball must pick two of those rare ones.
+
+180
+00:09:29,567 --> 00:09:32,047
+One hundredth, of one hundredth.
+
+181
+00:09:32,097 --> 00:09:34,266
+That is one in ten thousand.
+
+182
+00:09:35,667 --> 00:09:37,807
+And the level after that?
+
+183
+00:09:37,857 --> 00:09:39,987
+One in a hundred million.
+
+184
+00:09:40,037 --> 00:09:42,767
+There is simply nobody left up there.
+
+185
+00:09:46,937 --> 00:09:49,357
+Look closely at that pattern.
+
+186
+00:09:49,407 --> 00:09:51,837
+The number doesn't just shrink.
+
+187
+00:09:51,887 --> 00:09:54,197
+At every level, it gets squared.
+
+188
+00:09:55,057 --> 00:09:58,807
+Here are two buildings, with half of their windows lit.
+
+189
+00:09:58,857 --> 00:10:03,187
+On the left, every step cuts the lights in half.
+
+190
+00:10:03,237 --> 00:10:06,597
+On the right, every step squares the fraction.
+
+191
+00:10:07,406 --> 00:10:08,627
+Step one.
+
+192
+00:10:08,677 --> 00:10:12,157
+On the left, half of a half is a quarter.
+
+193
+00:10:12,207 --> 00:10:15,177
+On the right, a half times a half.
+
+194
+00:10:15,227 --> 00:10:16,757
+Also a quarter.
+
+195
+00:10:16,807 --> 00:10:18,577
+So far, no difference.
+
+196
+00:10:19,656 --> 00:10:20,897
+Step two.
+
+197
+00:10:20,947 --> 00:10:23,457
+The left goes down to an eighth.
+
+198
+00:10:23,507 --> 00:10:26,677
+But the right is a quarter times a quarter.
+
+199
+00:10:26,727 --> 00:10:27,837
+One sixteenth.
+
+200
+00:10:28,916 --> 00:10:30,217
+Step three.
+
+201
+00:10:30,266 --> 00:10:33,057
+The left is at one in sixteen.
+
+202
+00:10:33,107 --> 00:10:36,757
+The right is at one in two hundred and fifty six.
+
+203
+00:10:36,807 --> 00:10:38,707
+Almost completely dark.
+
+204
+00:10:39,827 --> 00:10:41,287
+Two more steps.
+
+205
+00:10:41,337 --> 00:10:45,587
+The left still has some lights on, at one in sixty four.
+
+206
+00:10:45,637 --> 00:10:48,507
+But the right has fallen off a cliff.
+
+207
+00:10:48,557 --> 00:10:50,156
+One in four billion.
+
+208
+00:10:51,557 --> 00:10:55,407
+And each step here is one more level of a tower.
+
+209
+00:10:55,457 --> 00:11:00,297
+That is why, with two choices, the very tall towers never get built.
+
+210
+00:11:04,017 --> 00:11:06,587
+So remember our billion balls?
+
+211
+00:11:06,637 --> 00:11:10,617
+With one choice, the tallest tower reached about twelve.
+
+212
+00:11:10,667 --> 00:11:12,937
+With two choices, it is four.
+
+213
+00:11:13,937 --> 00:11:17,917
+Mathematicians have a name for this kind of growth.
+
+214
+00:11:17,967 --> 00:11:20,077
+They call it log log n.
+
+215
+00:11:20,127 --> 00:11:24,237
+It sounds scary, but it only means cutting in half, done twice.
+
+216
+00:11:25,237 --> 00:11:28,437
+Take a billion, and keep cutting it in half.
+
+217
+00:11:28,487 --> 00:11:31,707
+After about thirty cuts, you are down to one.
+
+218
+00:11:31,757 --> 00:11:34,707
+That number of cuts is called log n.
+
+219
+00:11:34,757 --> 00:11:36,786
+For a billion, it is thirty.
+
+220
+00:11:37,917 --> 00:11:42,237
+Now take that thirty, and cut it in half again and again.
+
+221
+00:11:42,287 --> 00:11:44,507
+About five cuts, and you are down to one.
+
+222
+00:11:44,557 --> 00:11:46,557
+That is log log n.
+
+223
+00:11:46,607 --> 00:11:49,147
+A billion has become just five.
+
+224
+00:11:49,197 --> 00:11:53,187
+Very close to our little tower of four.
+
+225
+00:11:54,307 --> 00:11:56,957
+That is why it grows so slowly.
+
+226
+00:11:57,007 --> 00:11:59,107
+Even with a billion billion balls,
+
+227
+00:11:59,157 --> 00:12:02,276
+the second tower gains just one more ball.
+
+228
+00:12:06,296 --> 00:12:09,107
+So if two is good, is three better?
+
+229
+00:12:09,156 --> 00:12:10,607
+Let's test it.
+
+230
+00:12:10,656 --> 00:12:12,267
+Four warehouses.
+
+231
+00:12:12,317 --> 00:12:16,207
+Four hundred tubes and four thousand balls in each.
+
+232
+00:12:16,257 --> 00:12:19,487
+One choice, two choices, three, and four.
+
+233
+00:12:21,697 --> 00:12:25,607
+Going from one to two, the giant towers vanish.
+
+234
+00:12:25,656 --> 00:12:27,307
+From two to three?
+
+235
+00:12:27,357 --> 00:12:29,087
+You can hardly tell.
+
+236
+00:12:29,137 --> 00:12:30,897
+From three to four?
+
+237
+00:12:30,947 --> 00:12:32,127
+Even less.
+
+238
+00:12:32,977 --> 00:12:36,146
+The first extra look changes everything.
+
+239
+00:12:36,196 --> 00:12:38,847
+Every look after that is just polish.
+
+240
+00:12:39,977 --> 00:12:43,737
+That is why the idea is called the power of two choices,
+
+241
+00:12:43,786 --> 00:12:45,827
+and not the power of three.
+
+242
+00:12:49,617 --> 00:12:52,657
+This was proved in the nineteen nineties.
+
+243
+00:12:52,707 --> 00:12:56,347
+In nineteen ninety four, Yossi Azar, Andrei Broder,
+
+244
+00:12:56,397 --> 00:13:01,647
+Anna Karlin and Eli Upfal showed that a second choice makes an exponential difference.
+
+245
+00:13:02,507 --> 00:13:07,017
+In plain words, the tallest tower is not just a bit smaller.
+
+246
+00:13:07,067 --> 00:13:09,977
+It follows a completely different rule.
+
+247
+00:13:10,027 --> 00:13:15,347
+With one choice, the height grows like log n, divided by log log n.
+
+248
+00:13:15,397 --> 00:13:18,267
+With two, it is only log log n.
+
+249
+00:13:19,397 --> 00:13:24,537
+Two years later, Michael Mitzenmacher built his PhD thesis around the idea,
+
+250
+00:13:24,587 --> 00:13:26,587
+with a title that stuck.
+
+251
+00:13:26,637 --> 00:13:28,447
+The power of two choices.
+
+252
+00:13:32,507 --> 00:13:34,247
+But there is a catch.
+
+253
+00:13:34,297 --> 00:13:37,867
+The two picks have to be random, every single time.
+
+254
+00:13:38,727 --> 00:13:41,617
+Watch what happens when Pip gets lazy,
+
+255
+00:13:41,666 --> 00:13:44,437
+and always looks at the same two tubes.
+
+256
+00:13:44,487 --> 00:13:47,077
+It still chooses the shorter one.
+
+257
+00:13:47,127 --> 00:13:48,947
+Perfectly sensible.
+
+258
+00:13:48,997 --> 00:13:51,266
+And it builds two giant towers.
+
+259
+00:13:52,237 --> 00:13:54,587
+Comparing is not enough.
+
+260
+00:13:54,637 --> 00:13:57,127
+The magic needs both parts.
+
+261
+00:13:57,177 --> 00:13:59,927
+A little randomness, and a little looking.
+
+262
+00:14:03,717 --> 00:14:05,557
+And here is a twist.
+
+263
+00:14:05,607 --> 00:14:09,197
+Sometimes, knowing everything is actually worse.
+
+264
+00:14:09,247 --> 00:14:11,237
+Back to the supermarket.
+
+265
+00:14:11,287 --> 00:14:12,977
+A sign lights up.
+
+266
+00:14:13,027 --> 00:14:14,917
+Counter five is empty!
+
+267
+00:14:15,467 --> 00:14:17,187
+Everybody sees it.
+
+268
+00:14:17,237 --> 00:14:18,917
+Everybody runs.
+
+269
+00:14:18,967 --> 00:14:22,767
+And now counter five is the worst line in the whole shop.
+
+270
+00:14:23,727 --> 00:14:25,957
+Engineers call this herding.
+
+271
+00:14:26,007 --> 00:14:28,557
+News is always a little bit old.
+
+272
+00:14:28,607 --> 00:14:33,997
+And when everyone trusts the same old news, everyone makes the same mistake.
+
+273
+00:14:34,967 --> 00:14:37,977
+Notice that nobody here was foolish.
+
+274
+00:14:38,027 --> 00:14:41,147
+The news was correct when it was announced.
+
+275
+00:14:41,197 --> 00:14:45,457
+It just stopped being true, the moment everyone acted on it.
+
+276
+00:14:46,557 --> 00:14:50,567
+Now let each shopper glance at just two random lines.
+
+277
+00:14:50,617 --> 00:14:52,097
+No stampede.
+
+278
+00:14:52,146 --> 00:14:56,046
+They spread out, all by themselves, with nobody in charge.
+
+279
+00:14:59,936 --> 00:15:03,397
+And this is happening right now, behind your screen.
+
+280
+00:15:03,447 --> 00:15:08,917
+Every time you open an app, your request lands in a hall full of servers.
+
+281
+00:15:08,967 --> 00:15:14,026
+Something has to decide, in a blink, which one will handle it.
+
+282
+00:15:14,887 --> 00:15:18,887
+Popular tools, like Nginx, H A Proxy and Envoy,
+
+283
+00:15:18,937 --> 00:15:21,337
+can do exactly what Pip does.
+
+284
+00:15:21,387 --> 00:15:23,797
+Pick two servers at random.
+
+285
+00:15:23,847 --> 00:15:26,707
+Send the work to the less busy one.
+
+286
+00:15:27,967 --> 00:15:30,917
+The same idea helps decide where to store files,
+
+287
+00:15:30,967 --> 00:15:34,867
+where to run jobs, and where to keep data in memory.
+
+288
+00:15:34,916 --> 00:15:38,556
+Wherever things pile up, a second look helps.
+
+289
+00:15:39,776 --> 00:15:42,257
+So let's put the whole story together.
+
+290
+00:15:43,067 --> 00:15:44,837
+So, remember Pip.
+
+291
+00:15:44,887 --> 00:15:46,967
+Pure luck is unfair.
+
+292
+00:15:47,017 --> 00:15:49,807
+Perfect knowledge is expensive.
+
+293
+00:15:49,857 --> 00:15:53,187
+But right between them, there is a sweet spot.
+
+294
+00:15:54,447 --> 00:15:56,807
+You don't need the perfect choice.
+
+295
+00:15:56,857 --> 00:15:58,406
+You just need two.
